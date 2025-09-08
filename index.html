@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arush Bali - AI & Generative Media Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <style>
+        body {
+            font-family: 'Sora', sans-serif;
+            background-color: #0c0a09; /* Darker background */
+            color: #a8a29e; /* Stone color for text */
+        }
+        @keyframes gradient-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #22d3ee, #a78bfa, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: gradient-animation 6s ease-in-out infinite;
+        }
+        .glass-card {
+            background: rgba(31, 41, 55, 0.3); /* Semi-transparent */
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 0 15px rgba(167, 139, 250, 0.3), 0 0 30px rgba(34, 211, 238, 0.2), 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+        .skill-tag {
+             background-color: #374151;
+             transition: all 0.2s ease;
+        }
+        .skill-tag:hover {
+            background-color: #4f46e5;
+            color: white;
+            transform: scale(1.05);
+        }
+        /* Custom scrollbar for a more modern feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1c1917;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4f46e5;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6366f1;
+        }
+
+        @keyframes move-blob {
+            0%, 100% { transform: scale(1) translate(0, 0); }
+            50% { transform: scale(1.2) translate(20px, -30px); }
+        }
+        .animated-blob {
+            animation: move-blob 20s ease-in-out infinite alternate;
+        }
+
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Background decorative gradients -->
+    <div class="animated-blob absolute top-0 left-0 -translate-x-1/4 -translate-y-1/2 w-96 h-96 bg-purple-600/30 rounded-full blur-3xl -z-10"></div>
+    <div class="animated-blob absolute bottom-0 right-0 translate-x-1/4 translate-y-1/2 w-[30rem] h-[30rem] bg-cyan-600/30 rounded-full blur-3xl -z-10" style="animation-delay: -10s;"></div>
+
+    <!-- Container -->
+    <div class="container mx-auto max-w-5xl px-6 py-12">
+
+        <!-- Header Section -->
+        <header class="flex flex-col sm:flex-row items-center justify-between mb-24 reveal-up">
+            <div class="text-center sm:text-left">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tighter">Arush Bali</h1>
+                <p class="text-xl md:text-2xl mt-2 gradient-text font-semibold">AI Innovator & Quality Engineer</p>
+                <p class="mt-4 text-stone-400 max-w-xl">
+                    Detail-oriented engineer pivoting into the expansive world of Artificial Intelligence. I build with generative AI to create novel solutions and am driven by the endless possibilities at the intersection of technology and creativity.
+                </p>
+                <div class="mt-8 flex justify-center sm:justify-start space-x-4">
+                    <a href="https://linkedin.com/in/arushbali" target="_blank" class="text-stone-400 hover:text-white transition-transform duration-200 hover:scale-110">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
+                    </a>
+                     <a href="mailto:arush0704@gmail.com" class="text-stone-400 hover:text-white transition-transform duration-200 hover:scale-110">
+                        <svg class="w-8 h-8" xmlns="http://www.w.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <!-- Use the profile picture you'll provide -->
+            <img src="profile.jpg" alt="Arush Bali" class="mt-8 sm:mt-0 w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-4 border-white/10 shadow-lg">
+        </header>
+
+        <!-- Projects Section -->
+        <main>
+            <h2 class="text-3xl font-bold text-white mb-12 text-center reveal-up">Featured AI Projects</h2>
+
+            <!-- Project 1 -->
+            <div class="glass-card rounded-2xl p-6 md:p-8 mb-16 reveal-up">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold text-white">Dual Character Fusion with LoRA</h3>
+                        <p class="mt-3 text-stone-400">This project explores fine-tuning with Low-Rank Adaptation (LoRA) to merge two distinct characters into a single, cohesive AI portrait. The goal was to train two separate LoRA models on different individuals and then use ComfyUI to generate images combining their features in various creative scenarios.</p>
+                        <div class="mt-4"><span class="text-sm font-medium text-indigo-400 bg-indigo-900/50 py-1 px-3 rounded-full">#LoRA</span> <span class="text-sm font-medium text-cyan-400 bg-cyan-900/50 py-1 px-3 rounded-full">#ComfyUI</span></div>
+                        <div class="aspect-w-16 aspect-h-9 bg-gray-900 rounded-lg overflow-hidden mt-6">
+                            <iframe class="w-full h-full" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/iFsal97YG2g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Replace these with your images -->
+                        <img src="fusion-potrait.jpg" alt="Fusion Portrait" class="rounded-lg object-cover w-full h-48 col-span-2 transform hover:scale-105 transition-transform duration-300">
+                        <img src="fusion-fashion.jpg" alt="Fashion Shot" class="rounded-lg object-cover w-full h-40 transform hover:scale-105 transition-transform duration-300">
+                        <img src="fusion-mountain.jpg" alt="Mountain Summit" class="rounded-lg object-cover w-full h-40 transform hover:scale-105 transition-transform duration-300">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+             <div class="glass-card rounded-2xl p-6 md:p-8 mb-16 reveal-up">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                     <div class="grid grid-cols-2 gap-4 md:order-1">
+                        <img src="room-indian.jpg" alt="Indian Traditional" class="rounded-lg object-cover w-full h-48 col-span-2 transform hover:scale-105 transition-transform duration-300">
+                        <img src="room-contemporary.jpg" alt="Contemporary Style" class="rounded-lg object-cover w-full h-40 transform hover:scale-105 transition-transform duration-300">
+                        <img src="room-japandi.jpg" alt="Japandi Style" class="rounded-lg object-cover w-full h-40 transform hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="md:order-2">
+                        <h3 class="text-2xl font-bold text-white">AI-Powered Interior Design Makeover</h3>
+                        <p class="mt-3 text-stone-400">Using ComfyUI and ControlNet, this project transforms a single bedroom photo into various interior design styles. It demonstrates the power of AI in architectural visualization by applying styles like Contemporary, Minimalist, Indian Traditional, and more, while preserving the original room's structure.</p>
+                        <div class="mt-4"><span class="text-sm font-medium text-pink-400 bg-pink-900/50 py-1 px-3 rounded-full">#ControlNet</span> <span class="text-sm font-medium text-cyan-400 bg-cyan-900/50 py-1 px-3 rounded-full">#ComfyUI</span></div>
+                        <div class="aspect-w-16 aspect-h-9 bg-gray-900 rounded-lg overflow-hidden mt-6">
+                             <iframe class="w-full h-full" style="aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/q8vq3Hut2lk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Professional Experience Section -->
+            <div class="reveal-up mt-24">
+                <h2 class="text-3xl font-bold text-white mb-12 text-center">Professional Experience</h2>
+                <div class="glass-card rounded-2xl p-6 md:p-8">
+                    <div class="relative border-l-2 border-white/10 pl-6 space-y-12">
+                         <!-- WorkSpan -->
+                        <div class="relative">
+                            <div class="absolute -left-[34px] top-1 w-4 h-4 bg-indigo-500 rounded-full border-4 border-stone-800"></div>
+                            <p class="text-sm text-stone-400">March 2023 - Present</p>
+                            <h3 class="text-xl font-bold text-white mt-1">Senior Quality Engineer</h3>
+                            <p class="text-indigo-400">WorkSpan</p>
+                            <p class="mt-2 text-stone-400">Leading QA for enterprise co-sell solutions, ensuring quality for integrations with Google, AWS, and Microsoft. Responsible for test strategy, documentation, and stakeholder demos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Skills & Learning Path -->
+            <div class="grid md:grid-cols-2 gap-12 mt-24">
+                <!-- Skills -->
+                <div class="reveal-up">
+                    <h2 class="text-3xl font-bold text-white mb-6 text-center">My Toolkit</h2>
+                    <div class="glass-card p-6 rounded-2xl">
+                        <h3 class="font-semibold text-white mb-4">AI & Machine Learning</h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">Generative AI</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">ComfyUI</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">LoRA Fine-Tuning</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">Image Generation</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">Video Generation</span>
+                        </div>
+                        <h3 class="font-semibold text-white mb-4 mt-6">Technical & QA</h3>
+                         <div class="flex flex-wrap gap-3">
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">Python</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">Test Automation</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">Manual Testing</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">SQL</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">Azure DevOps</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">C/C++</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">Data Structures</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">AWS Console</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">Salesforce</span>
+                            <span class="skill-tag text-sm font-medium px-3 py-1 rounded-full">Functional Testing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Learning Path -->
+                <div class="reveal-up">
+                    <h2 class="text-3xl font-bold text-white mb-6 text-center">Learning Roadmap</h2>
+                     <div class="glass-card p-6 rounded-2xl">
+                         <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0"><svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></div>
+                                <div><span class="font-semibold text-white">Completed:</span><p class="text-stone-400">Generative Models, LoRA & ComfyUI</p></div>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0 animate-pulse"><svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg></div>
+                                <div><span class="font-semibold text-white">Next Up:</span><p class="text-stone-400">Deep Dive into Large Language Models (LLMs)</p></div>
+                            </li>
+                            <li class="flex items-start">
+                               <div class="w-6 h-6 bg-stone-600 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0"><svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7"></path></svg></div>
+                                <div><span class="font-semibold text-white">Future Focus:</span><p class="text-stone-400">RAG, Advanced Fine-Tuning & Agent Building</p></div>
+                            </li>
+                        </ul>
+                     </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-24 border-t border-white/10 pt-8 reveal-up">
+            <h3 class="text-2xl font-bold gradient-text">Let's build the future.</h3>
+            <p class="text-stone-500 mt-2">Interested in collaborating? Reach out!</p>
+            <p class="text-stone-600 mt-6 text-sm">&copy; 2025 Arush Bali</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // Simple scroll reveal animation
+        const sr = ScrollReveal({
+            distance: '50px',
+            duration: 1000,
+            easing: 'ease-in-out',
+            reset: false
+        });
+
+        sr.reveal('.reveal-up', {
+            origin: 'bottom',
+            interval: 100,
+        });
+    </script>
+</body>
+</html>
+
